@@ -5,6 +5,10 @@ authors:
 url: https://kjhealy.github.io/nycstreets/
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: man/figures/nycstreets.png
+      alt: "nycstreets hex logo: a black line map of streets in upper Manhattan inside a green border."
   bslib:
     base_font: {google: "IBM Plex Sans"}
     heading_font: {google: "IBM Plex Sans"}

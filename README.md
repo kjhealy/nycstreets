@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# nycstreets <img src="man/figures/nycstreets.png" align="right" width="360">
+# nycstreets <img src="man/figures/nycstreets.png" align="right" width="224">
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/kjhealy/nycstreets/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/kjhealy/nycstreets/actions/workflows/R-CMD-check.yaml)
